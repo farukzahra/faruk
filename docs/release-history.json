@@ -7,7 +7,8 @@
       "date": "2026-12-09",
       "title": "Download do currículo abaixo de 1 MB",
       "summary": "O PDF do currículo passou de 1,4 MB para 321 KB: a foto impressa agora é um JPEG de 500 px gerado no build, em vez de um PNG de 800 px embutido sem compressão. Texto, links, layout e qualidade visual do documento continuam iguais.",
-      "type": "fix"
+      "type": "fix",
+      "commit": "9d56f18"
     },
     {
       "version": "1.12.1",
