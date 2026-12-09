@@ -1,7 +1,14 @@
 {
-  "currentVersion": "1.12.1",
-  "updatedAt": "2026-11-05T15:23:04.000Z",
+  "currentVersion": "1.12.2",
+  "updatedAt": "2026-12-09T00:00:00.000Z",
   "entries": [
+    {
+      "version": "1.12.2",
+      "date": "2026-12-09",
+      "title": "Download do currículo abaixo de 1 MB",
+      "summary": "O PDF do currículo passou de 1,4 MB para 321 KB: a foto impressa agora é um JPEG de 500 px gerado no build, em vez de um PNG de 800 px embutido sem compressão. Texto, links, layout e qualidade visual do documento continuam iguais.",
+      "type": "fix"
+    },
     {
       "version": "1.12.1",
       "date": "2026-11-05",

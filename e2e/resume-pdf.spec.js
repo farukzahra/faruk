@@ -39,6 +39,10 @@ test("downloaded resume PDF contains the rendered resume content", async ({ page
   expect(filePath).toBeTruthy();
   const buffer = await readFile(filePath);
   expect(buffer.subarray(0, 5).toString()).toBe("%PDF-");
+  // Download must stay under 1 MB (optimized print photo, see scripts/generate-resume-pdf.mjs).
+  expect(buffer.length, "downloaded resume PDF must be under 1 MB").toBeLessThan(
+    1024 * 1024
+  );
 
   const { getDocument } = await import("pdfjs-dist/legacy/build/pdf.mjs");
   const loadingTask = getDocument({ data: new Uint8Array(buffer) });

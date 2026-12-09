@@ -6,7 +6,7 @@
  */
 import { createServer } from "node:http";
 import { spawn } from "node:child_process";
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { chromium } from "playwright";
@@ -28,6 +28,26 @@ const OUT_DIST = path.join(
   "assets",
   "Faruk Zahra - CV - Resume.pdf"
 );
+
+const PHOTO_SRC = path.join(
+  ROOT,
+  "frontend",
+  "public",
+  "assets",
+  "profile.png"
+);
+const PHOTO_PRINT = path.join(
+  ROOT,
+  "frontend",
+  "public",
+  "assets",
+  "profile-print.jpg"
+);
+// The photo renders at 120px in the resume (screen and print). Chromium embeds
+// the source bitmap at its full resolution, so an 800px lossless PNG alone made
+// the PDF ~1.2 MB. 500px keeps it at ~300 DPI on that 120px box.
+const PHOTO_PRINT_SIZE = 500;
+const PHOTO_PRINT_QUALITY = 0.9;
 
 function run(cmd, args, opts = {}) {
   return new Promise((resolve, reject) => {
@@ -101,13 +121,61 @@ async function serveDist() {
   return { server, baseUrl: `http://127.0.0.1:${port}` };
 }
 
-async function main() {
-  await ensureBuild();
-  const { server, baseUrl } = await serveDist();
-  console.log(`Serving dist at ${baseUrl}`);
-
-  const browser = await chromium.launch({ headless: true });
+async function buildPrintPhoto(browser) {
+  const source = `data:image/png;base64,${readFileSync(PHOTO_SRC).toString(
+    "base64"
+  )}`;
+  const page = await browser.newPage();
   try {
+    const dataUrl = await page.evaluate(
+      async ({ src, size, quality }) => {
+        const image = new Image();
+        image.src = src;
+        await image.decode();
+        const canvas = document.createElement("canvas");
+        canvas.width = size;
+        canvas.height = size;
+        const context = canvas.getContext("2d");
+        context.imageSmoothingEnabled = true;
+        context.imageSmoothingQuality = "high";
+        const scale = Math.max(size / image.naturalWidth, size / image.naturalHeight);
+        const width = image.naturalWidth * scale;
+        const height = image.naturalHeight * scale;
+        context.drawImage(
+          image,
+          (size - width) / 2,
+          (size - height) / 2,
+          width,
+          height
+        );
+        return canvas.toDataURL("image/jpeg", quality);
+      },
+      { src: source, size: PHOTO_PRINT_SIZE, quality: PHOTO_PRINT_QUALITY }
+    );
+
+    const next = Buffer.from(dataUrl.split(",")[1], "base64");
+    if (existsSync(PHOTO_PRINT) && readFileSync(PHOTO_PRINT).equals(next)) {
+      console.log(`Print photo up to date: ${PHOTO_PRINT}`);
+      return;
+    }
+    writeFileSync(PHOTO_PRINT, next);
+    console.log(`Print photo written: ${PHOTO_PRINT} (${next.length} bytes)`);
+  } finally {
+    await page.close();
+  }
+}
+
+async function main() {
+  const browser = await chromium.launch({ headless: true });
+  let server;
+  let baseUrl;
+  try {
+    // Must run before the build so the optimized photo lands in public/ and dist/.
+    await buildPrintPhoto(browser);
+    await ensureBuild();
+    ({ server, baseUrl } = await serveDist());
+    console.log(`Serving dist at ${baseUrl}`);
+
     const page = await browser.newPage({
       viewport: { width: 1280, height: 1800 },
       deviceScaleFactor: 1,
@@ -147,7 +215,7 @@ async function main() {
     console.log(`PDF written: ${OUT}`);
   } finally {
     await browser.close();
-    server.close();
+    if (server) server.close();
   }
 }
 

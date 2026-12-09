@@ -1573,6 +1573,13 @@ body.lumen-theme-active .v-application {
     display: block !important;
   }
 
+  /* Print/PDF uses the optimized 500px JPEG built by `npm run pdf`
+     (scripts/generate-resume-pdf.mjs). The 800px lossless PNG alone made the
+     PDF ~1.2 MB, while the photo is only rendered at 120px. */
+  .profile-photo img {
+    content: url("/assets/profile-print.jpg");
+  }
+
   .sidebar-section--skills ul {
     display: block !important;
     flex-wrap: unset !important;
