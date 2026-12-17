@@ -1,179 +1,202 @@
 {
-  "version": 1,
+  "version": 2,
   "skills": {
     "ask-before-architecture": {
       "source": "farukzahra/agent-skills",
+      "commit": "fc7a5dbfdc6c6361533dda6604d83f6d42e6b61a",
       "sourceType": "github",
       "skillPath": "skills/ask-before-architecture/SKILL.md",
-      "computedHash": "639c5ec8415032eaac1722e19b11dfbc426b516cae0b38378c3316bb867f9248"
+      "computedHash": "f00f5a3fb1a63187748f860b7e7117c934b63fef08422340db3a8c197ae7230f"
     },
     "automate-before-manual": {
       "source": "farukzahra/agent-skills",
+      "commit": "fc7a5dbfdc6c6361533dda6604d83f6d42e6b61a",
       "sourceType": "github",
       "skillPath": "skills/automate-before-manual/SKILL.md",
-      "computedHash": "5667493257e61810743da5c16336159e179210176b6a97ee6a1e77c72fb594e8"
+      "computedHash": "a83b197f96e7d446ee3b617d970ae321d9746bf85ef44851964ef2d49895fb53"
     },
     "brainstorming": {
       "source": "obra/superpowers",
       "sourceType": "github",
       "skillPath": "skills/brainstorming/SKILL.md",
-      "computedHash": "b73750a92bc4b5deeaafa0680fba706b9e89e091cdea40ee36a0420fc059fe4c"
+      "computedHash": "80089bd99b7b4855979bb5cb0c4554252f889495c3965838d9d0b0870e0737dc"
     },
     "caveman-commit": {
       "source": "farukzahra/agent-skills",
+      "commit": "fc7a5dbfdc6c6361533dda6604d83f6d42e6b61a",
       "sourceType": "github",
       "skillPath": "skills/caveman-commit/SKILL.md",
-      "computedHash": "f028652defd5fdeddcce2994083cb1a7b201ee827bba8e2495546ee159fca3de"
+      "computedHash": "248b3a443a6f80ccaa99741c60078379c7d316077e3bb52cc6ccb0f29037a9cf"
     },
     "diagrams-mermaid": {
       "source": "farukzahra/agent-skills",
+      "commit": "fc7a5dbfdc6c6361533dda6604d83f6d42e6b61a",
       "sourceType": "github",
       "skillPath": "skills/diagrams-mermaid/SKILL.md",
-      "computedHash": "e8c2b5d132eee066c8412fe3a244f5dff626a03d64153e4b5283a2ef85cfb8fa"
+      "computedHash": "899929bdf0f10fec0b5d5de8b393f198075873415819d97c908addbf13bfcca5"
     },
     "dont-be-lazy": {
       "source": "farukzahra/agent-skills",
+      "commit": "fc7a5dbfdc6c6361533dda6604d83f6d42e6b61a",
       "sourceType": "github",
       "skillPath": "skills/dont-be-lazy/SKILL.md",
-      "computedHash": "b0feb69594448cb2561e20ce1c43ded74b7d85d08836361bbb28ea71c1890c43"
+      "computedHash": "01f78d4224a1194debc8f77bb3d83936c1615b640c6ae49f798af9b05bddceda"
     },
     "dont-forget": {
       "source": "farukzahra/agent-skills",
+      "commit": "fc7a5dbfdc6c6361533dda6604d83f6d42e6b61a",
       "sourceType": "github",
       "skillPath": "skills/dont-forget/SKILL.md",
-      "computedHash": "d609d1d25d12a9a5d895c7fbaf8a45871488d3e505c523cd720dde75ffa982e8"
+      "computedHash": "8226e58164aaec0457292c4b18dbe8c8ebcec4b8314dd48674308a0cdf58e20b"
     },
     "find-job": {
       "source": "farukzahra/agent-skills",
+      "commit": "fc7a5dbfdc6c6361533dda6604d83f6d42e6b61a",
       "sourceType": "github",
       "skillPath": "skills/find-job/SKILL.md",
-      "computedHash": "f06df7d896c06915b1a49b28e50793a5ef67eea1c59216ff1d5cd4363284774e"
+      "computedHash": "20255a4d81c54f196f30c41c601a88084dd883248291fdcc6978e0b41ee098fa"
     },
     "find-skills": {
       "source": "vercel-labs/skills",
       "sourceType": "github",
       "skillPath": "skills/find-skills/SKILL.md",
-      "computedHash": "781bd6d3f9b19f8c9af6b53d8d0e4876d0183841b565db34ca7092ffa412d111"
+      "computedHash": ""
     },
     "finish-with-dev-server": {
       "source": "farukzahra/agent-skills",
+      "commit": "fc7a5dbfdc6c6361533dda6604d83f6d42e6b61a",
       "sourceType": "github",
       "skillPath": "skills/finish-with-dev-server/SKILL.md",
-      "computedHash": "7ffc870d76d2636813c5697233a1a886e32fa5092b2e7c1a7fe34610a24ac275"
+      "computedHash": "bf4bc58d11b388ec46f67070a8a823ddcc4d04df1ff9eba26fdc5dac581c1b09"
     },
     "frontend-design": {
       "source": "anthropics/skills",
       "sourceType": "github",
       "skillPath": "skills/frontend-design/SKILL.md",
-      "computedHash": "93f53fd1c0352d3d7ec17b8f73d7351bf76f4821e55d123c9d2abc2c53ba48e4"
+      "computedHash": "e1481fcd7484d1bc55f2ca7170b788d7357821f5595d27e7132ec7df6841b0cf"
     },
     "google-calendar-mcp": {
       "source": "farukzahra/agent-skills",
+      "commit": "fc7a5dbfdc6c6361533dda6604d83f6d42e6b61a",
       "sourceType": "github",
       "skillPath": "skills/google-calendar-mcp/SKILL.md",
-      "computedHash": "62e361b364353d1ed8444ad9cb36c629d99021ac4181e76bad7f9e3555a00856"
+      "computedHash": "32d28e1ba715772717413ec4f4710a4f7695fc24bb74e7aea7bbddc3218ce5ad"
     },
     "hallmark": {
       "source": "nutlope/hallmark",
       "sourceType": "github",
       "skillPath": "skills/hallmark/SKILL.md",
-      "computedHash": "d3a20aae61e43793d74932c92b63bcad5882e73ec1c8545b858910fd95b25136"
+      "computedHash": "21dd43ff72ea3aaef39289d464fe942a9673a9138264c814b21339b67756c261"
     },
     "handoff": {
       "source": "mattpocock/skills",
       "sourceType": "github",
       "skillPath": "skills/productivity/handoff/SKILL.md",
-      "computedHash": "00e2d31992d62490083ed2fa2fc2a4418362f765875a59e7a3dc52836f826ab2"
+      "computedHash": "f60a2c3688379b7a306b3a7b8dd4120eab39da44c74fa2cb62d6424935f04aa7"
     },
     "humanizer": {
       "source": "blader/humanizer",
       "sourceType": "github",
       "skillPath": "SKILL.md",
-      "computedHash": "pending"
+      "computedHash": ""
     },
     "init-fmz": {
       "source": "farukzahra/agent-skills",
+      "commit": "fc7a5dbfdc6c6361533dda6604d83f6d42e6b61a",
       "sourceType": "github",
       "skillPath": "skills/init-fmz/SKILL.md",
-      "computedHash": "d011eea55240f10e86bad9ece7246e3bbf80c9ead3394a33b785cf295b41fd51"
+      "computedHash": "aeccfce0c59dd236502b3a2a293a251078caf1d0a0d41f9b616511135d954633"
     },
     "instagram-chrome-post": {
       "source": "farukzahra/agent-skills",
+      "commit": "fc7a5dbfdc6c6361533dda6604d83f6d42e6b61a",
       "sourceType": "github",
       "skillPath": "skills/instagram-chrome-post/SKILL.md",
-      "computedHash": "6082c4399bb120cfaf64d5b3a14eec3b1d9f54e070178caaeaf8f4d84834ede9"
+      "computedHash": "1bc4333475301f147d8be4928ec80821eaaf9fce312a4f5438f1b061e3928f8e"
     },
     "nodejs-backend-patterns": {
       "source": "wshobson/agents",
       "sourceType": "github",
       "skillPath": "plugins/javascript-typescript/skills/nodejs-backend-patterns/SKILL.md",
-      "computedHash": "48294eab8cded4902690197f684e2053c6fa02af303a1397ab53ea41e7d7a6bd"
+      "computedHash": "f691594e425548221e2f19001c4789c8da35019f27cc562650680f8ad3d64de3"
     },
     "playwright-best-practices": {
       "source": "currents-dev/playwright-best-practices-skill",
       "sourceType": "github",
       "skillPath": "SKILL.md",
-      "computedHash": "996c8cafaa0b6bcb1a6de785a63fb4a3dfe794f17584ff82daedec9e3eaacad3"
+      "computedHash": "b957d30830cbb1c66e07dab9f53720dba92e2c8a692189191b8539b7b83f6a7c"
     },
     "project-init": {
       "source": "farukzahra/agent-skills",
+      "commit": "fc7a5dbfdc6c6361533dda6604d83f6d42e6b61a",
       "sourceType": "github",
       "skillPath": "skills/project-init/SKILL.md",
-      "computedHash": "a2c2a24ff6dc05293c850cd092f18a1b1c251df46c9f7d6ef0ad260addfd4472"
+      "computedHash": "46ed84541a67a0bca77509ed26df8f186002f05e49710ac2de3696ac204091c3"
     },
     "recap": {
       "source": "farukzahra/agent-skills",
+      "commit": "fc7a5dbfdc6c6361533dda6604d83f6d42e6b61a",
       "sourceType": "github",
       "skillPath": "skills/recap/SKILL.md",
-      "computedHash": "d0e12d72b0c70473fe785d177f729f1ab098d821d6b49ef619f8da0c182cdcd2"
+      "computedHash": "de124f2f2da9a6b7178fcc274db08f8f56d089c6d900fa66ec5b94a501abccac"
     },
     "semantic-version": {
       "source": "farukzahra/agent-skills",
+      "commit": "fc7a5dbfdc6c6361533dda6604d83f6d42e6b61a",
       "sourceType": "github",
       "skillPath": "skills/semantic-version/SKILL.md",
-      "computedHash": "0d736dc574837851509a5c8438bd5441f251632b0101af45c437e2d0cc6a97f5"
+      "computedHash": "34c2bfc14740a38e8161ef522af9c8c43dcd7afb348a9d2da8abc82ff0de9b5a"
+    },
+    "skills-sh-maintainer": {
+      "source": "farukzahra/agent-skills",
+      "commit": "fc7a5dbfdc6c6361533dda6604d83f6d42e6b61a",
+      "sourceType": "github",
+      "skillPath": "skills/skills-sh-maintainer/SKILL.md",
+      "computedHash": "9d96bf22e98fda6ea100ecb75be6584f38be07dbe6f5d130e1509df79bf50b2c"
     },
     "systematic-debugging": {
       "source": "obra/superpowers",
       "sourceType": "github",
       "skillPath": "skills/systematic-debugging/SKILL.md",
-      "computedHash": "792a368e074981d7e3138edb439e138489b2ac247cd1e5739fab52af680fb17b"
+      "computedHash": "03319a1413a0c18525b75ebc0a85051e6611eb3072ed0b12f7dc70eaaf243942"
     },
     "tdd": {
       "source": "mattpocock/skills",
       "sourceType": "github",
       "skillPath": "skills/engineering/tdd/SKILL.md",
-      "computedHash": "f23403cf05c3a4b0dec9983f7818cf1b53ebddd9cc406593fa46d9694b8c259a"
+      "computedHash": "8fb0f95ce4c400876ba6084d83d1ee37b354b15813af85ddff29564dabcc1d6c"
     },
     "ui-change-e2e": {
       "source": "farukzahra/agent-skills",
+      "commit": "fc7a5dbfdc6c6361533dda6604d83f6d42e6b61a",
       "sourceType": "github",
       "skillPath": "skills/ui-change-e2e/SKILL.md",
-      "computedHash": "1fb18fb4979ad68f00fe39c158ee71854dfd933528ebe8b89a6d82a633f6ab0d"
+      "computedHash": "3acdb55246b8b85c5dd4f32942b022747d98e73af5be5c54e4f25410ecce66f1"
     },
     "validate-before-share": {
       "source": "farukzahra/agent-skills",
+      "commit": "fc7a5dbfdc6c6361533dda6604d83f6d42e6b61a",
       "sourceType": "github",
       "skillPath": "skills/validate-before-share/SKILL.md",
-      "computedHash": "9bf78f4e6836d04eca5b593a659bc8cb603352cdeba24b45421a690d1358299e"
+      "computedHash": "62d8948f41ffab106da3fdbafe872722b05ac0c56b316c983bf00b063a624f9b"
     },
     "verification-before-completion": {
       "source": "obra/superpowers",
       "sourceType": "github",
       "skillPath": "skills/verification-before-completion/SKILL.md",
-      "computedHash": "9b446f0c7fe1cfb560b1d34439523b1a76d5f177290007b2c053a1c749a4a8ba"
+      "computedHash": "27005a4d9747d1d65cdfe1446113b7bfb1b0e5a62db47a02a1570ef7aa9d4723"
     },
     "vue-best-practices": {
       "source": "hyf0/vue-skills",
       "sourceType": "github",
       "skillPath": "skills/vue-best-practices/SKILL.md",
-      "computedHash": "21132f6c11c765bd11d0d6ad081122dd858630073e2123b651e58f17b399b131"
+      "computedHash": "496716099c9cf2d0b210b716f86ca0011b017b220332ca8369411a4d47aaf477"
     },
     "writing-plans": {
       "source": "obra/superpowers",
       "sourceType": "github",
       "skillPath": "skills/writing-plans/SKILL.md",
-      "computedHash": "b73b59d43c34c3fc225bfae419c458bb216af80df25fc0c545dfa7fd2a161722"
+      "computedHash": "a282fc66bbd6945c4337e545863b3a4ee33bf26bf2e66bfa29d9d1fee78fc8a9"
     }
   }
 }
