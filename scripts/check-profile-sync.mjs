@@ -50,6 +50,21 @@ async function main() {
     );
   }
 
+  if (!/^\+[1-9]\d{9,14}$/.test(profile.phone ?? "")) {
+    errors.push(`docs/profile.json: phone must be in E.164 format (e.g. +5541991628179)`);
+  }
+  if (profile.phone && profile.phoneDisplay) {
+    const phoneDigits = profile.phone.replace(/\D/g, "");
+    const displayDigits = profile.phoneDisplay.replace(/\D/g, "");
+    if (phoneDigits !== displayDigits) {
+      errors.push(
+        `docs/profile.json: phoneDisplay (${profile.phoneDisplay}) has different digits than phone (${profile.phone})`
+      );
+    }
+  } else {
+    errors.push(`docs/profile.json: phone and phoneDisplay are required`);
+  }
+
   const [resume, index, devCheck, emailContent, sendResume, sendDialog, linkedin, emailPreview] =
     await Promise.all([
       read(files.resume),
@@ -72,8 +87,13 @@ async function main() {
     [resume, `<p class="title">${profile.title}</p>`, files.resume],
     [resume, `<p class="keywords">${keywordsLine}</p>`, files.resume],
     [resume, `${profile.summaryOpening} with 20+ years`, files.resume],
+    [resume, `href="tel:${profile.phone}"`, files.resume],
+    [resume, profile.phoneDisplay, files.resume],
+    [linkedin, profile.phoneDisplay, files.linkedin],
     [index, `<title>${profile.siteTitle}</title>`, files.index],
     [emailContent, `I am a ${profile.summaryOpening} with more than 20 years`, files.emailContent],
+    [emailContent, profile.phoneDisplay, files.emailContent],
+    [emailPreview, profile.phoneDisplay, files.emailPreview],
     [emailContent, profile.emailSubject.en, files.emailContent],
     [emailContent, profile.emailSubject.pt, files.emailContent],
     [sendResume, profile.emailSubject.en, files.sendResume],

@@ -73,6 +73,9 @@ const previousRoles = [
         <a href="mailto:farukz@gmail.com">
           <i class="fa-solid fa-envelope" /> farukz@gmail.com
         </a>
+        <a href="tel:+5541991628179">
+          <i class="fa-solid fa-phone" /> +55 41 99162-8179
+        </a>
         <a href="https://linkedin.com/in/farukz" target="_blank" rel="noreferrer">
           <i class="fa-brands fa-linkedin" /> linkedin.com/in/farukz
         </a>

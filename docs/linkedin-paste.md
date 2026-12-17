@@ -11,6 +11,18 @@ LinkedIn **does not** expose a personal API to update About / Experience / Skill
 Senior Full Stack Engineer | Staff / Principal Software Engineer | Solutions Architect | AI Engineering
 ```
 
+## Contact
+
+```
+Faruk Zahra
+Curitiba, PR, Brazil
+E-mail: farukz@gmail.com
+Phone: +55 41 99162-8179
+LinkedIn: https://linkedin.com/in/farukz
+GitHub: https://github.com/farukzahra
+Site: https://www.faruk.dev.br
+```
+
 ## About
 
 ```

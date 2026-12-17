@@ -27,6 +27,7 @@ Thank you for considering my application. I look forward to the opportunity to d
 Sincerely,
 
 Faruk Zahra
++55 41 99162-8179 | farukz@gmail.com | https://www.faruk.dev.br
 
 ---
 
@@ -57,6 +58,7 @@ Thank you for considering my application. I look forward to the opportunity to d
 Sincerely,
 
 Faruk Zahra
++55 41 99162-8179 | farukz@gmail.com | https://www.faruk.dev.br
 
 ---
 
@@ -85,6 +87,7 @@ Agradeço pela consideração da minha candidatura. Fico no aguardo da oportunid
 Atenciosamente,
 
 Faruk Zahra
++55 41 99162-8179 | farukz@gmail.com | https://www.faruk.dev.br
 
 ---
 
@@ -115,5 +118,6 @@ Agradeço pela consideração da minha candidatura. Fico no aguardo da oportunid
 Atenciosamente,
 
 Faruk Zahra
++55 41 99162-8179 | farukz@gmail.com | https://www.faruk.dev.br
 
 ---

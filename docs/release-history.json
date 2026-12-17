@@ -1,7 +1,14 @@
 {
-  "currentVersion": "1.12.2",
-  "updatedAt": "2026-12-09T00:00:00.000Z",
+  "currentVersion": "1.13.0",
+  "updatedAt": "2026-12-17T00:00:00.000Z",
   "entries": [
+    {
+      "version": "1.13.0",
+      "date": "2026-12-17",
+      "title": "Telefone de contato no currículo, no PDF e no e-mail",
+      "summary": "O telefone +55 41 99162-8179 passa a aparecer no currículo da web, no PDF baixado e na assinatura do e-mail Enviar Currículo, com link tel: para discagem direta. O número vive em docs/profile.json e o check:profile falha se site, PDF, pacote do LinkedIn e e-mails divergirem.",
+      "type": "feat"
+    },
     {
       "version": "1.12.2",
       "date": "2026-12-09",
